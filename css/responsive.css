@@ -1,0 +1,249 @@
+ 
+ 
+@media (min-width: 1400px){
+
+}
+
+
+@media (min-width: 1200px) and (max-width: 1399.98px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+html {
+    scroll-behavior: smooth;
+}
+    
+    
+
+.menu_fix {
+    background: transparent;
+}
+
+
+
+
+
+
+}
+
+
+
+
+
+/* ===================================================================================== */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+body{
+    overflow-x: hidden;
+}
+html {
+    scroll-behavior: smooth;
+}
+.menu_fix {
+
+    background: azure;
+}
+
+.main_menu ul li a {
+    border: 1px solid rgba(245, 245, 245, 0.264);
+}
+
+
+.menu_fix .navbar-brand {
+    color: #278ff6;
+    line-height: 10px;
+}
+
+
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+
+
+
+.main_menu .navbar-toggler i {
+    color: #278ff6;
+}
+
+#navbarSupportedContent {
+    margin-top: 19px;
+    background: #212428;
+    padding-right: 12px;
+    text-align: center;
+}
+
+
+.backtop {
+    border-radius: 0;
+    bottom: 34px;
+    right: 21px;
+
+}
+
+}
+
+
+
+
+/* =============================================================================================== */
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.pre_loader p {
+    font-size: 26px;
+    margin-top: -30px;
+}
+.fetures_col {
+    width: 100%;
+    margin-left: 0px;
+}
+.menu_fix {
+
+    background: azure;
+}
+
+
+
+.menu_fix .navbar-brand {
+    color: #278ff6;
+    line-height: 10px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+
+
+
+.main_menu .navbar-toggler i {
+    color: #278ff6;
+}
+
+#navbarSupportedContent {
+    margin-top: 21px;
+    background: #212428;
+    padding-right: 12px;
+}
+
+
+
+.backtop {
+    border-radius: 0;
+    bottom: 34px;
+    right: 21px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+/* ============================================================================================== */
+/* ============================================================================================== */
+
+
+
+@media (max-width: 575.98px) {
+
+body{
+    overflow-x: hidden;
+}
+
+.pre_loader h2 {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.pre_loader p {
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    opacity: 0.7;
+}
+
+
+
+.backtop {
+    right: 44%;
+    
+}
+.main_menu {
+    height: 53px;
+    top: 0px;
+}
+
+.menu_fix{
+
+    background: azure;
+}
+
+
+
+.menu_fix .navbar-brand{
+    color: #278ff6;
+    line-height: 10px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+
+
+
+.main_menu  .navbar-toggler i{
+    color: #278ff6;
+}
+
+#navbarSupportedContent{
+    margin-top: 12px;
+    background: #212428;
+    padding-right: 12px;
+}
+    
+
+.main_menu ul li a {
+    text-align: center;
+}
+
+
+
+
+}
+
